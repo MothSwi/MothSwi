@@ -18,7 +18,7 @@
 <div id=header align=center>
 <details align=middle> 
  <summary>.𝑜𝑜𝑚𝑓𝑠, 𝑓𝑜𝑙𝑙𝑜𝑤 𝑡ℎ𝑒𝑚 𝑝𝑙𝑠</summary>
-<a href="https://github.com/TheMisfortunate">𝗌𝗎𝗋𝗏/𝖺𝗅𝖿𝗒</a> , <a href="https://github.com/AllyStxr">𝖺𝗅𝗅𝗒𝗌𝗍𝗑𝗋</a> , <a href="https://github.com/ShinyAbolish">𝗌𝗁𝗂𝗇𝗒</a> , <a href="https://github.com/RUMBLEOFTHEBLACKCASCADE">garnet</a> , <a href="https://github.com/muffinyum42">muffin</a>
+<a href="https://github.com/TheMisfortunate">𝗌𝗎𝗋𝗏/𝖺𝗅𝖿𝗒</a> , <a href="https://github.com/AllyStxr">𝖺𝗅𝗅𝗒𝗌𝗍𝗑𝗋</a> , <a href="https://github.com/ShinyAbolish">𝗌𝗁𝗂𝗇𝗒</a> , <a href="https://github.com/RUMBLEOFTHEBLACKCASCADE">garnet</a> , <a href="https://github.com/muffinyum42">muffin</a> , <a href="https://github.com/Venomvortex428">vortex</a>
 </details>
 <p align="center"><img src="https://files.catbox.moe/i0h7dm.png" /> </p>
 <p align="center"> i take drawing requests feel free to ask!! </p>
